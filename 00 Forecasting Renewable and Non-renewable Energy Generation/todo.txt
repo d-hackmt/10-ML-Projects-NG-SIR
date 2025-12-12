@@ -1,0 +1,7 @@
+DT , RF ml algos put , and try xg boost too
+
+Neural network try a beter one maybe you can reduce error 
+
+arima models before trying , remove 1000 values and then predict on them lets see
+
+Depoly this shit 
